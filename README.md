@@ -4,7 +4,7 @@
 
 **Puhong Duan, Lulu Shi, Xudong Kang, and Shutao Li**
 
-**Accepted for publication in IEEE Geoscience and Remote Sensing Magazine.**
+**IEEE Geoscience and Remote Sensing Magazine, 2026, 10.1109/MGRS.2026.3744246.**
 
 ## Overview
 
