@@ -1,6 +1,6 @@
 # HDE: Hierarchical Domain Expert
 
-### Rehearsal-Free Multimodal Remote Sensing Continual Classification
+### [Rehearsal-Free Multimodal Remote Sensing Continual Classification](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11819901)
 
 **[Puhong Duan](https://scholar.google.ch/citations?hl=en&user=IYUlx_8AAAAJ&view_op=list_works&sortby=pubdate), Lulu Shi,  [Xudong Kang](https://scholar.google.ch/citations?user=5XOeLZYAAAAJ&hl=en), and Shutao Li**
 
