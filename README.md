@@ -6,23 +6,13 @@
 
 **IEEE Geoscience and Remote Sensing Magazine, 2026, 10.1109/MGRS.2026.3744246.**
 
-## Overview
+###   🌱Abstract
+> Multimodal remote sensing continual classification aims to incrementally learn discriminative representations from heterogeneous modalities for land cover classification while mitigating catastrophic forgetting. Existing methods either rely on replay buffers or organize task-specific adaptation modules in a flat manner, which limits their applicability under rehearsal-free constraints and fails to explicitly model the relationships among remote sensing categories. To address these issues, we propose a hierarchical domain expert (HDE) framework for rehearsal-free multimodal remote sensing continual classification. Specifically, a shared multimodal backbone is first trained on the base task and then frozen to avoid representation drift. On this basis, we design a large language model (LLM)-guided domain expert construction (LDC) strategy to organize lightweight experts in a structured hierarchy. When new classes are introduced, their semantic descriptions are compared with those of existing experts, enabling the model to either inherit knowledge from related parent experts or establish new root experts for novel domains. Furthermore, we propose a prototype-weighted expert path aggregation (PEPA) method, which adaptively aggregates the responses of parent and child experts according to class prototype similarities. Extensive experiments on five public datasets and a large-scale self-constructed dataset demonstrate that the proposed method consistently outperforms existing approaches in classification performance.
 
-HDE is a framework for rehearsal-free class-incremental classification of multimodal remote sensing images. A shared backbone learns complementary hyperspectral and auxiliary-modality representations on the base task and is then frozen. **LLM-guided Domain Expert Construction (LDC)** organizes lightweight adapters into a hierarchy so that new categories can inherit knowledge from related experts. **Prototype-weighted Expert Path Aggregation (PEPA)** combines predictions along expert paths using compact prototype statistics, without task identities at inference or replay of historical image patches.
-
-```mermaid
-flowchart LR
-    A[HSI + LiDAR / DSM / SAR] --> B[Shared multimodal backbone]
-    B --> C[Hierarchical domain experts]
-    D[Class descriptions and domain priors] --> E[LDC: expert construction]
-    E --> C
-    B --> F[Shared-space prototypes]
-    C --> G[Expert-space prototypes]
-    C --> H[PEPA: root-to-leaf path aggregation]
-    F --> H
-    G --> H
-    H --> I[Classification over all seen classes]
-```
+### 🧩 Overall
+<div align="center">
+  <img src="a.png" alt="Architecture" width="80%">
+</div>
 
 Training reads local `llm_priors/*.json` files and does not require an online LLM service or API key. The supplied Dizhi priors use manually specified domain groups.
 
