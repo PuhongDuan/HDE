@@ -1,0 +1,24 @@
+{
+  "dataset": "Trento",
+  "classes": {
+    "1": "Apple trees",
+    "2": "Buildings",
+    "3": "Ground",
+    "4": "Woods",
+    "5": "Vineyard",
+    "6": "Roads"
+  },
+  "experts": [
+    {"id": 0, "name": "orchard_vineyard_vegetation", "classes": [1, 5]},
+    {"id": 1, "name": "dense_woods", "classes": [4]},
+    {"id": 2, "name": "built_transport_surface", "classes": [2, 6]},
+    {"id": 3, "name": "bare_ground", "classes": [3]}
+  ],
+  "pairwise": {
+    "1-5": {"semantic": 0.82, "spectral": 0.78, "spatial": 0.70, "confusion": 0.72, "total": 0.76},
+    "1-4": {"semantic": 0.78, "spectral": 0.74, "spatial": 0.68, "confusion": 0.64, "total": 0.71},
+    "2-6": {"semantic": 0.66, "spectral": 0.72, "spatial": 0.84, "confusion": 0.76, "total": 0.75},
+    "3-6": {"semantic": 0.48, "spectral": 0.58, "spatial": 0.60, "confusion": 0.52, "total": 0.55},
+    "3-5": {"semantic": 0.52, "spectral": 0.60, "spatial": 0.55, "confusion": 0.48, "total": 0.54}
+  }
+}

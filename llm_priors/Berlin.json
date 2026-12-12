@@ -1,0 +1,32 @@
+{
+  "dataset": "Berlin",
+  "classes": {
+    "1": "Forest",
+    "2": "Residential Area",
+    "3": "Industrial Area",
+    "4": "Low Plants",
+    "5": "Soil",
+    "6": "Allotment",
+    "7": "Commercial Area",
+    "8": "Water"
+  },
+  "experts": [
+    {"id": 0, "name": "vegetation_canopy", "classes": [1, 4]},
+    {"id": 1, "name": "urban_built_area", "classes": [2, 3, 7]},
+    {"id": 2, "name": "bare_soil_allotment", "classes": [5, 6]},
+    {"id": 3, "name": "water", "classes": [8]}
+  ],
+  "pairwise": {
+    "1-4": {"semantic": 0.82, "spectral": 0.80, "spatial": 0.72, "confusion": 0.74, "total": 0.77},
+    "2-3": {"semantic": 0.72, "spectral": 0.68, "spatial": 0.76, "confusion": 0.72, "total": 0.72},
+    "2-7": {"semantic": 0.84, "spectral": 0.74, "spatial": 0.82, "confusion": 0.80, "total": 0.80},
+    "3-7": {"semantic": 0.82, "spectral": 0.76, "spatial": 0.80, "confusion": 0.78, "total": 0.79},
+    "5-6": {"semantic": 0.68, "spectral": 0.70, "spatial": 0.64, "confusion": 0.62, "total": 0.66},
+    "4-5": {"semantic": 0.56, "spectral": 0.66, "spatial": 0.58, "confusion": 0.60, "total": 0.60},
+    "4-6": {"semantic": 0.60, "spectral": 0.62, "spatial": 0.58, "confusion": 0.54, "total": 0.58},
+    "2-6": {"semantic": 0.66, "spectral": 0.56, "spatial": 0.62, "confusion": 0.58, "total": 0.60},
+    "3-5": {"semantic": 0.54, "spectral": 0.60, "spatial": 0.56, "confusion": 0.54, "total": 0.56},
+    "1-8": {"semantic": 0.30, "spectral": 0.28, "spatial": 0.38, "confusion": 0.26, "total": 0.30},
+    "4-8": {"semantic": 0.36, "spectral": 0.32, "spatial": 0.42, "confusion": 0.30, "total": 0.35}
+  }
+}

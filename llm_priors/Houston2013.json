@@ -1,0 +1,39 @@
+{
+  "dataset": "Houston2013",
+  "classes": {
+    "1": "Healthy grass",
+    "2": "Stressed grass",
+    "3": "Synthetic grass",
+    "4": "Trees",
+    "5": "Soil",
+    "6": "Water",
+    "7": "Residential",
+    "8": "Commercial",
+    "9": "Road",
+    "10": "Highway",
+    "11": "Railway",
+    "12": "Parking lot 1",
+    "13": "Parking lot 2",
+    "14": "Tennis court",
+    "15": "Running track"
+  },
+  "experts": [
+    {"id": 0, "name": "vegetation_canopy", "classes": [1, 2, 4]},
+    {"id": 1, "name": "artificial_turf_sport", "classes": [3, 14, 15]},
+    {"id": 2, "name": "bare_soil_water", "classes": [5, 6]},
+    {"id": 3, "name": "urban_building_area", "classes": [7, 8]},
+    {"id": 4, "name": "transport_parking_surface", "classes": [9, 10, 11, 12, 13]}
+  ],
+  "pairwise": {
+    "1-2": {"semantic": 0.95, "spectral": 0.88, "spatial": 0.75, "confusion": 0.85, "total": 0.86},
+    "1-4": {"semantic": 0.78, "spectral": 0.74, "spatial": 0.82, "confusion": 0.65, "total": 0.75},
+    "3-14": {"semantic": 0.74, "spectral": 0.72, "spatial": 0.86, "confusion": 0.78, "total": 0.78},
+    "3-15": {"semantic": 0.70, "spectral": 0.68, "spatial": 0.82, "confusion": 0.75, "total": 0.74},
+    "7-8": {"semantic": 0.86, "spectral": 0.70, "spatial": 0.82, "confusion": 0.80, "total": 0.80},
+    "9-10": {"semantic": 0.92, "spectral": 0.82, "spatial": 0.86, "confusion": 0.88, "total": 0.87},
+    "9-11": {"semantic": 0.76, "spectral": 0.72, "spatial": 0.84, "confusion": 0.80, "total": 0.78},
+    "9-12": {"semantic": 0.72, "spectral": 0.78, "spatial": 0.76, "confusion": 0.76, "total": 0.76},
+    "12-13": {"semantic": 0.96, "spectral": 0.88, "spatial": 0.86, "confusion": 0.92, "total": 0.91},
+    "14-15": {"semantic": 0.72, "spectral": 0.65, "spatial": 0.80, "confusion": 0.68, "total": 0.71}
+  }
+}

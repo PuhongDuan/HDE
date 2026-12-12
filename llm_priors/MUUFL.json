@@ -1,0 +1,40 @@
+{
+  "dataset": "MUUFL",
+  "classes": {
+    "1": "Tree",
+    "2": "Mostly grass",
+    "3": "Mixed ground surface",
+    "4": "Dirt and sand",
+    "5": "Road material",
+    "6": "Water",
+    "7": "Building shadow",
+    "8": "Building",
+    "9": "Sidewalk",
+    "10": "Yellow curb",
+    "11": "Cloth panels"
+  },
+  "experts": [
+    {"id": 0, "name": "vegetation_canopy", "classes": [1, 2]},
+    {"id": 1, "name": "mixed_bare_ground", "classes": [3, 4]},
+    {"id": 2, "name": "transport_surface", "classes": [5, 9, 10]},
+    {"id": 3, "name": "water", "classes": [6]},
+    {"id": 4, "name": "built_shadow", "classes": [7, 8]},
+    {"id": 5, "name": "artificial_panels", "classes": [11]}
+  ],
+  "pairwise": {
+    "1-2": {"semantic": 0.84, "spectral": 0.82, "spatial": 0.78, "confusion": 0.80, "total": 0.81},
+    "3-4": {"semantic": 0.78, "spectral": 0.84, "spatial": 0.80, "confusion": 0.82, "total": 0.81},
+    "5-9": {"semantic": 0.86, "spectral": 0.76, "spatial": 0.84, "confusion": 0.78, "total": 0.81},
+    "5-10": {"semantic": 0.78, "spectral": 0.64, "spatial": 0.72, "confusion": 0.66, "total": 0.70},
+    "9-10": {"semantic": 0.82, "spectral": 0.66, "spatial": 0.76, "confusion": 0.68, "total": 0.73},
+    "7-8": {"semantic": 0.88, "spectral": 0.82, "spatial": 0.90, "confusion": 0.86, "total": 0.87},
+    "3-5": {"semantic": 0.52, "spectral": 0.62, "spatial": 0.58, "confusion": 0.56, "total": 0.57},
+    "4-5": {"semantic": 0.56, "spectral": 0.66, "spatial": 0.62, "confusion": 0.62, "total": 0.62},
+    "8-9": {"semantic": 0.58, "spectral": 0.52, "spatial": 0.64, "confusion": 0.58, "total": 0.58},
+    "10-11": {"semantic": 0.46, "spectral": 0.58, "spatial": 0.50, "confusion": 0.50, "total": 0.51},
+    "5-11": {"semantic": 0.42, "spectral": 0.54, "spatial": 0.48, "confusion": 0.48, "total": 0.48},
+    "2-3": {"semantic": 0.58, "spectral": 0.56, "spatial": 0.54, "confusion": 0.52, "total": 0.55},
+    "1-6": {"semantic": 0.34, "spectral": 0.30, "spatial": 0.42, "confusion": 0.28, "total": 0.34},
+    "6-8": {"semantic": 0.26, "spectral": 0.28, "spatial": 0.32, "confusion": 0.24, "total": 0.28}
+  }
+}

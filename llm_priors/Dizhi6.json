@@ -1,0 +1,45 @@
+{
+  "dataset": "Dizhi6",
+  "provenance": "Manually specified grouping; no measured pairwise similarity.",
+  "classes": {
+    "1": "Farmland",
+    "2": "Forest",
+    "3": "Residential",
+    "4": "Industrial",
+    "5": "Water",
+    "6": "Bare soil"
+  },
+  "experts": [
+    {
+      "id": 0,
+      "name": "vegetation",
+      "classes": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": 1,
+      "name": "built_surface",
+      "classes": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": 2,
+      "name": "water",
+      "classes": [
+        5
+      ]
+    },
+    {
+      "id": 3,
+      "name": "bare_soil",
+      "classes": [
+        6
+      ]
+    }
+  ],
+  "pairwise": {}
+}

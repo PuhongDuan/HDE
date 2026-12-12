@@ -1,0 +1,115 @@
+{
+  "dataset": "Augsburg",
+  "classes": {
+    "1": "Forest",
+    "2": "Residential Area",
+    "3": "Industrial Area",
+    "4": "Low Plants",
+    "5": "Allotment",
+    "6": "Commercial Area",
+    "7": "Water"
+  },
+  "experts": [
+    {
+      "id": 0,
+      "name": "vegetation_mixed_land",
+      "classes": [1, 4, 5]
+    },
+    {
+      "id": 1,
+      "name": "urban_built_area",
+      "classes": [2, 3, 6]
+    },
+    {
+      "id": 2,
+      "name": "water",
+      "classes": [7]
+    }
+  ],
+  "pairwise": {
+    "1-4": {
+      "semantic": 0.80,
+      "spectral": 0.84,
+      "spatial": 0.74,
+      "confusion": 0.78,
+      "total": 0.79
+    },
+    "1-5": {
+      "semantic": 0.68,
+      "spectral": 0.70,
+      "spatial": 0.62,
+      "confusion": 0.66,
+      "total": 0.67
+    },
+    "4-5": {
+      "semantic": 0.78,
+      "spectral": 0.76,
+      "spatial": 0.72,
+      "confusion": 0.74,
+      "total": 0.75
+    },
+    "2-3": {
+      "semantic": 0.74,
+      "spectral": 0.70,
+      "spatial": 0.78,
+      "confusion": 0.72,
+      "total": 0.74
+    },
+    "2-6": {
+      "semantic": 0.84,
+      "spectral": 0.72,
+      "spatial": 0.80,
+      "confusion": 0.78,
+      "total": 0.79
+    },
+    "3-6": {
+      "semantic": 0.82,
+      "spectral": 0.74,
+      "spatial": 0.78,
+      "confusion": 0.76,
+      "total": 0.78
+    },
+    "2-5": {
+      "semantic": 0.58,
+      "spectral": 0.54,
+      "spatial": 0.62,
+      "confusion": 0.56,
+      "total": 0.57
+    },
+    "3-5": {
+      "semantic": 0.48,
+      "spectral": 0.54,
+      "spatial": 0.52,
+      "confusion": 0.50,
+      "total": 0.51
+    },
+    "5-6": {
+      "semantic": 0.56,
+      "spectral": 0.52,
+      "spatial": 0.60,
+      "confusion": 0.54,
+      "total": 0.55
+    },
+    "4-7": {
+      "semantic": 0.42,
+      "spectral": 0.38,
+      "spatial": 0.48,
+      "confusion": 0.36,
+      "total": 0.41
+    },
+    "6-7": {
+      "semantic": 0.34,
+      "spectral": 0.30,
+      "spatial": 0.42,
+      "confusion": 0.28,
+      "total": 0.34
+    },
+    "1-7": {
+      "semantic": 0.28,
+      "spectral": 0.25,
+      "spatial": 0.42,
+      "confusion": 0.25,
+      "total": 0.30
+    }
+  }
+}
