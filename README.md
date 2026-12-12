@@ -2,7 +2,7 @@
 
 ### Rehearsal-Free Multimodal Remote Sensing Continual Classification
 
-**Puhong Duan, Lulu Shi, Xudong Kang^*, and Shutao Li**
+**[Puhong Duan](https://scholar.google.ch/citations?hl=en&user=IYUlx_8AAAAJ&view_op=list_works&sortby=pubdate), Lulu Shi, Xudong Kang, and Shutao Li**
 
 **IEEE Geoscience and Remote Sensing Magazine, DOI: 2026, 10.1109/MGRS.2026.3744246.**
 
