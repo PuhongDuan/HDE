@@ -2,9 +2,9 @@
 
 ### Rehearsal-Free Multimodal Remote Sensing Continual Classification
 
-**Puhong Duan, Lulu Shi, Xudong Kang, and Shutao Li**
+**Puhong Duan, Lulu Shi, Xudong Kang^*, and Shutao Li**
 
-**IEEE Geoscience and Remote Sensing Magazine, 2026, 10.1109/MGRS.2026.3744246.**
+**IEEE Geoscience and Remote Sensing Magazine, DOI: 2026, 10.1109/MGRS.2026.3744246.**
 
 ###   🌱Abstract
 > Multimodal remote sensing continual classification aims to incrementally learn discriminative representations from heterogeneous modalities for land cover classification while mitigating catastrophic forgetting. Existing methods either rely on replay buffers or organize task-specific adaptation modules in a flat manner, which limits their applicability under rehearsal-free constraints and fails to explicitly model the relationships among remote sensing categories. To address these issues, we propose a hierarchical domain expert (HDE) framework for rehearsal-free multimodal remote sensing continual classification. Specifically, a shared multimodal backbone is first trained on the base task and then frozen to avoid representation drift. On this basis, we design a large language model (LLM)-guided domain expert construction (LDC) strategy to organize lightweight experts in a structured hierarchy. When new classes are introduced, their semantic descriptions are compared with those of existing experts, enabling the model to either inherit knowledge from related parent experts or establish new root experts for novel domains. Furthermore, we propose a prototype-weighted expert path aggregation (PEPA) method, which adaptively aggregates the responses of parent and child experts according to class prototype similarities. Extensive experiments on five public datasets and a large-scale self-constructed dataset demonstrate that the proposed method consistently outperforms existing approaches in classification performance.
